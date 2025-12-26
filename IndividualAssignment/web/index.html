@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: "Times New Roman", Arial, sans-serif;
+            background: linear-gradient(135deg, #570D8F, #8F0D75);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+            animation: float 3s ease-in-out infinite;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        a {
+            display: inline-block;
+            padding: 12px 20px;
+            font-size: 18px;
+            text-decoration: none;
+            color: black;
+            background: #ffffff;
+            border-radius: 6px;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+
+        a:hover {
+            background-color: black;
+            color: #ffffff;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 5px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>WELCOME TO PERSONAL INFORMATION COLLECTOR</h1>
+    <p>Click the link below to add your personal information.</p>
+
+    <a href="AddPersonalInformation.html">My personal information</a><br>
+    <a href="viewProfile.jsp">List Profile Information</a>
+
+</body>
+</html>

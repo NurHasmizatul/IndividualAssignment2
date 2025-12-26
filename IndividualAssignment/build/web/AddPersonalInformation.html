@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile Form</title>
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Arial, sans-serif;
+            background: linear-gradient(135deg, #730058, #ff4ec1);
+        }
+
+        .form-container {
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+            min-height: 100vh;
+        }
+
+        form {
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+            width: 400px;
+            overflow-y: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #730058;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #730058;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 95%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            color: white;
+            background-color: #730058;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 10px;
+        }
+
+        button:hover {
+            background-color: #ff4ec1;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            padding: 12px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #730058;
+            background-color: #f0f0f0;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background-color: #730058;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <form action="ProfileServlet" method="POST">
+            <h2>Personal Profile</h2>
+
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Student ID:</label>
+            <input type="text" name="studentId" required>
+
+            <label>Program:</label>
+            <input type="text" name="program" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Hobbies:</label>
+            <input type="text" name="hobbies" required>
+
+            <label>Self Introduction:</label>
+            <textarea name="intro" rows="5" required></textarea>
+
+            <button type="submit">Submit</button>
+            <a href="index.html">HomePage</a>
+        </form>
+    </div>
+
+</body>
+</html>
